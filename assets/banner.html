@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --face: #cfc8b8; --ink: #1a1712; --ink-soft: #4a443a;
+    --hi: #fbf8f0; --sh: #7c7565; --sh-d: #3a352c;
+    --title-a: #2a2620; --title-b: #6c6456;
+    --accent: #b017b0; --accent-d: #7d0f7d;
+    --pill-bg: #2a2620; --pill-fg: #f4efe4;
+    --visitor-num: #5ee06a;
+    --x-blue: #57b6f5; --x-blue-d: #2e8fd0;
+    --farcaster-purple: #8a63d2; --farcaster-purple-d: #6240a3;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "IBM Plex Mono", monospace;
+    -webkit-font-smoothing: none;
+    background: #c8c0ad;
+    background-image:
+      radial-gradient(rgba(60,53,44,0.16) 1px, transparent 1px),
+      radial-gradient(rgba(60,53,44,0.10) 1px, transparent 1px);
+    background-size: 14px 14px, 14px 14px;
+    background-position: 0 0, 7px 7px;
+    width: 430px;
+    padding: 6px;
+  }
+  .raised {
+    background: var(--face);
+    box-shadow:
+      inset -2px -2px 0 0 var(--sh-d), inset 2px 2px 0 0 var(--hi),
+      inset -3px -3px 0 0 var(--sh), inset 3px 3px 0 0 var(--face);
+  }
+  .win { padding: 3px; }
+  .titlebar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 3px 4px 3px 8px;
+    background: linear-gradient(90deg, var(--title-a), var(--title-b));
+    color: #f4efe4;
+  }
+  .tb-icon {
+    width: 12px; height: 12px; background: var(--accent);
+    box-shadow: inset -1px -1px 0 var(--accent-d), inset 1px 1px 0 #e98ee9;
+    flex: none;
+  }
+  .tb-title {
+    font-family: "Pixelify Sans", sans-serif; font-weight: 600;
+    font-size: 12px; letter-spacing: .3px; flex: 1;
+    text-shadow: 1px 1px 0 rgba(0,0,0,.4);
+  }
+  .tb-btns { display: flex; gap: 3px; }
+  .tb-btn {
+    width: 16px; height: 14px; display: grid; place-items: center;
+    font-family: "Pixelify Sans", sans-serif; font-size: 10px; color: var(--ink);
+  }
+  .body {
+    padding: 12px 14px 10px;
+    text-align: center;
+  }
+  h1 {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 28px; font-weight: 700;
+    margin: 0 0 4px; color: var(--ink);
+    letter-spacing: 0.5px;
+  }
+  h1 .accent {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+  }
+  .sub {
+    font-size: 11px; color: var(--ink-soft);
+    margin: 0;
+    letter-spacing: 0.3px;
+  }
+  .sub .dot { color: var(--accent); }
+  .pills {
+    display: flex; justify-content: center; align-items: center;
+    gap: 5px; flex-wrap: nowrap;
+  }
+  .pill {
+    display: inline-flex; align-items: stretch;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    overflow: hidden;
+    box-shadow:
+      inset -1px -1px 0 rgba(0,0,0,0.35),
+      inset 1px 1px 0 rgba(255,255,255,0.12);
+  }
+  .pill .lbl, .pill .val {
+    padding: 3px 6px;
+    display: inline-flex; align-items: center;
+    font-weight: 700;
+  }
+  .pill .lbl { background: var(--pill-bg); color: var(--pill-fg); }
+  .pill .val { font-weight: 700; }
+  .pill.visitors .val { background: #1e1b16; color: var(--visitor-num); }
+  .pill.x .val { background: var(--x-blue); color: #08293f; }
+  .pill.farcaster .val { background: var(--farcaster-purple); color: #1c1230; }
+</style>
+</head>
+<body>
+  <div class="win raised">
+    <div class="titlebar">
+      <span class="tb-icon"></span>
+      <span class="tb-title">alex.exe &mdash; README.md</span>
+      <span class="tb-btns">
+        <span class="tb-btn raised">_</span>
+        <span class="tb-btn raised">&#9633;</span>
+        <span class="tb-btn raised">&times;</span>
+      </span>
+    </div>
+    <div class="body">
+      <h1>hi, I'm <span class="accent">alex</span></h1>
+      <p class="sub">blockchain tech <span class="dot">&bull;</span> iwdwd for life (&#10095;&#9697;&#10094;)</p>
+    </div>
+  </div>
+</body>
+</html>
