@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://alxstai.com">
-    <img src="assets/banner.png" alt="hi, I'm alex — blockchain tech" width="100%" />
+    <img src="assets/banner.png" alt="hi, I'm alex — blockchain & agentic tech" width="100%" />
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 
 ### `~/about`
 
-- 🌱 &nbsp;I'm currently working on & learning **DeFi, crypto(logy) and web3 security**
+- 🌱 &nbsp;I'm currently working on & learning **DeFi, crypto(logy) and autonomous research**
 - 🔗 &nbsp;All of my links/projects can be found on alxstai.com, **[here!](https://alxstai.com)**
 
 ---
