@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://alxstai.com">
-    <img src="assets/banner.png" alt="hi, I'm alex — iwdwd for life" width="100%" />
+    <img src="assets/banner.png" alt="hi, I'm alex, iwdwd for life" width="100%" />
   </a>
 </p>
 
