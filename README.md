@@ -138,6 +138,6 @@
 
 <p align="center">
   <a href="https://github.com/dragmakex">
-    <img src="assets/top_languages_xp.png" alt="most used languages" width="100%" />
+    <img src="assets/top_languages.png" alt="most used languages" width="100%" />
   </a>
 </p>
